@@ -17,6 +17,10 @@ app.get("/personal",(req,res)=>{
 })
 })
 
+app.get("/about", (req, res) => {
+    res.send("This is my deployed backend 🚀");
+});
+
 app.listen(process.env.PORT,()=>{
     console.log(`port is running at ${process.env.PORT}`)
 })
